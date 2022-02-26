@@ -20,8 +20,8 @@ Website must haves
 
 Optionals
 
-Currency
-My reservations
-Other hotels managed by the chain
-Taxi from airport
+* Currency
+* My reservations
+* Other hotels managed by the chain
+* Taxi from airport
 
