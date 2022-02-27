@@ -25,3 +25,4 @@ Optionals
 * Other hotels managed by the chain
 * Taxi from airport
 
+- **Use ajax and javascript to generate json from HTML form data.**
