@@ -222,4 +222,6 @@ Work on user log in with Sailahari
 Waiting for Sailahari to come up with some validation for create user API and hotel search API
 
 
+![sprint-1](https://user-images.githubusercontent.com/13237444/162349739-1f93a6cd-917d-409a-ae0e-1e59e818f0ce.png)
+![sprint-2](https://user-images.githubusercontent.com/13237444/162349765-0ca9fc4c-3a4c-4ef5-ab6c-4e2c8947190d.png)
 
