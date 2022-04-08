@@ -28,7 +28,12 @@ Optionals
 - **Use ajax and javascript to generate json from HTML form data.**
 
 
+Technologies used- 
 
+1. Springboot in backend
+2. AWS RDS and MySQL for database
+3. Postman for API testing
+4. HTML,CSS,JavaScript,Bootstrap for front end
 
 
 
