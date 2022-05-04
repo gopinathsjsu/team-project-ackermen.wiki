@@ -2,30 +2,6 @@ Welcome to the team-project-ackermen wiki!
 
 Some design inputs from team members
 
-Teja Ganapati Jaddipal- 02/25/2022
-
-Website must haves
-
- * Booking part with number of rooms, check-in and check-out dates, number of guests including children and the hotel location
-*  Login/Signup part
-* Header/Footer
-*  Join hotel rewards 
-*  On going offers
-*  Sitemap
-*  Social media links
-*  About
-*  Latest advisory
-*  Logo
-*  Contact us
-
-Optionals
-
-* Currency
-* My reservations
-* Other hotels managed by the chain
-* Taxi from airport
-
-- **Use ajax and javascript to generate json from HTML form data.**
 
 
 Technologies used- 
@@ -229,6 +205,35 @@ Waiting for Sailahari to come up with some validation for create user API and ho
 
 Week -5 
 
+Pavan Karthik
+
+* What tasks did I work on / complete?
+Working on homepage UI
+Create remaining wireframes
+* What am I planning to work on next?
+Remaining page UI
+* What tasks are blocked waiting on another team member?
+No blockers
+
+Saikrishna
+
+* What tasks did I work on / complete?
+Working on homepage UI
+* What am I planning to work on next?
+Remaining page UI
+* What tasks are blocked waiting on another team member?
+No blockers
+
+Sailahari
+
+* What tasks did I work on / complete?
+Come up with some validations for Booking API
+* What am I planning to work on next?
+Work on user log in with Teja
+* What tasks are blocked waiting on another team member?
+No blockers
+
+
 Teja
 
 * What tasks did I work on / complete?
@@ -238,6 +243,246 @@ Resolve connection link failure issue for AWS connection
 Create booking API
 * What tasks are blocked waiting on another team member?
 No Blockers
+
+Week -6 
+
+Pavan Karthik
+
+* What tasks did I work on / complete?
+Working on user profile page UI
+Create remaining wireframes
+* What am I planning to work on next?
+Remaining pages UI
+* What tasks are blocked waiting on another team member?
+No blockers
+
+Saikrishna
+
+* What tasks did I work on / complete?
+Working on booking history page UI
+* What am I planning to work on next?
+Remaining page UI
+* What tasks are blocked waiting on another team member?
+No blockers
+
+Sailahari
+
+* What tasks did I work on / complete?
+Worked on Login functionality
+* What am I planning to work on next?
+Work on Modify/delete booking API
+* What tasks are blocked waiting on another team member?
+No blockers
+
+
+Teja
+
+* What tasks did I work on / complete?
+Started working on Booking API and user login
+Resolve connection link failure issue for AWS connection
+* What am I planning to work on next?
+Comeup with validations for delete/modify booking API
+* What tasks are blocked waiting on another team member?
+No Blockers
+
+
+Week -7 
+
+Pavan Karthik
+
+* What tasks did I work on / complete?
+Working on login popup, finished all wireframes
+* What am I planning to work on next?
+Remaining pages UI
+* What tasks are blocked waiting on another team member?
+No blockers
+
+Saikrishna
+
+* What tasks did I work on / complete?
+Working on payment page UI
+* What am I planning to work on next?
+Remaining page UI
+* What tasks are blocked waiting on another team member?
+No blockers
+
+Sailahari
+
+* What tasks did I work on / complete?
+Worked on modify/delete booking
+* What am I planning to work on next?
+Work on Admin APIs
+* What tasks are blocked waiting on another team member?
+No blockers
+
+
+Teja
+
+* What tasks did I work on / complete?
+Completed booking API creation and testing
+* What am I planning to work on next?
+Create some test cases for admin APIs
+* What tasks are blocked waiting on another team member?
+No Blockers
+
+
+Week -8 
+
+Pavan Karthik
+
+* What tasks did I work on / complete?
+Completed all remaining work on UI development and wireframes
+* What am I planning to work on next?
+Front end backend integration
+* What tasks are blocked waiting on another team member?
+Waiting for backend team to finish APIs
+
+Saikrishna
+
+* What tasks did I work on / complete?
+Completed all remaining work on UI
+* What am I planning to work on next?
+Front end backend integration
+* What tasks are blocked waiting on another team member?
+Waiting for backend team to finish APIs
+
+Sailahari
+
+* What tasks did I work on / complete?
+Completed Admin API creation and testing
+* What am I planning to work on next?
+Front end backend integration
+* What tasks are blocked waiting on another team member?
+No blockers
+
+
+Teja
+
+* What tasks did I work on / complete?
+Created some test cases for admin APIs
+* What am I planning to work on next?
+Front end backend integration
+* What tasks are blocked waiting on another team member?
+No Blockers
+
+Week -9 
+
+Pavan Karthik
+
+* What tasks did I work on / complete?
+Started with Front end backend integration
+* What am I planning to work on next?
+The remaining Front end backend integration
+* What tasks are blocked waiting on another team member?
+No blockers
+
+Saikrishna
+
+* What tasks did I work on / complete?
+Started with Front end backend integration
+* What am I planning to work on next?
+Few code changes necessary for Front end backend integration
+* What tasks are blocked waiting on another team member?
+No blockers
+
+Sailahari
+
+* What tasks did I work on / complete?
+Started with Front end backend integration
+* What am I planning to work on next?
+Remaining Front end backend integration
+* What tasks are blocked waiting on another team member?
+No blockers
+
+
+Teja
+
+* What tasks did I work on / complete?
+Started with Front end backend integration
+* What am I planning to work on next?
+Few code changes necessary for Front end backend integration
+* What tasks are blocked waiting on another team member?
+No blockers
+
+
+Week -10 
+
+Pavan Karthik
+
+* What tasks did I work on / complete?
+Made some progress with Front end backend integration
+* What am I planning to work on next?
+The remaining Front end backend integration
+* What tasks are blocked waiting on another team member?
+No blockers
+
+Saikrishna
+
+* What tasks did I work on / complete?
+Work on aws project deployment with Teja
+* What am I planning to work on next?
+Final testing after deployment
+* What tasks are blocked waiting on another team member?
+No blockers
+
+Sailahari
+
+* What tasks did I work on / complete?
+Made some progress with Front end backend integration
+* What am I planning to work on next?
+The remaining Front end backend integration
+* What tasks are blocked waiting on another team member?
+No blockers
+
+
+Teja
+
+* What tasks did I work on / complete?
+Work on aws project deployment with Saikrishna
+* What am I planning to work on next?
+Final testing after deployment
+* What tasks are blocked waiting on another team member?
+No blockers
+
+
+Week -11 
+
+Pavan Karthik
+
+* What tasks did I work on / complete?
+Completed Front end backend integration
+* What am I planning to work on next?
+Final testing after deployment
+* What tasks are blocked waiting on another team member?
+Waiting for Teja and Saikrishna to complete deployment on aws
+
+Saikrishna
+
+* What tasks did I work on / complete?
+Completed aws project deployment
+* What am I planning to work on next?
+Project demo preparation and demo dry run
+* What tasks are blocked waiting on another team member?
+No blockers
+
+Sailahari
+
+* What tasks did I work on / complete?
+Completed Front end backend integration
+* What am I planning to work on next?
+Final testing after deployment
+* What tasks are blocked waiting on another team member?
+Waiting for Teja and Saikrishna to complete deployment on aws
+
+
+Teja
+
+* What tasks did I work on / complete?
+Completed aws project deployment
+* What am I planning to work on next?
+Project demo preparation and demo dry run
+* What tasks are blocked waiting on another team member?
+No blockers
 
 
 ![sprint-1](https://user-images.githubusercontent.com/13237444/162349739-1f93a6cd-917d-409a-ae0e-1e59e818f0ce.png)
