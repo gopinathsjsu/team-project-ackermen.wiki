@@ -15,9 +15,11 @@ Technologies used-
 
 XP core values - 
 
-1. Feedback - after each team member’s assigned story is done, other team members do a review and give some feedback about the work.
-2. Simplicity - We are very specific about what we are going to develop, not creating any features which are not mentioned in requirements
-3. Respect - we respect everyone's ideas/inputs regarding project in team. We come to a consensus.
+1. Feedback -  We provide our feedback to each teammate and listen to them carefully. We meet every week to discuss the feedback, how to improve the weak spots.We adjust our project by gather feedback on design and implementations. After each team member’s assigned story is done, other team members do a review and give some feedback about the work.
+
+2. Simplicity - We are very specific about what we are going to develop, not creating any features which are not mentioned in requirements. Throughout the project, we guaranteed complete transparency, integrity, and ultimate reliability.
+
+3. Respect - We respect everyone's ideas/inputs regarding project in team and come to a consensus. From the beginning of the project each team member had valued others opinion and also considered others ideas and suggestions and respected each others.
 
 
 
